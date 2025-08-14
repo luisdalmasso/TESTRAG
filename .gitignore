@@ -1,0 +1,67 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.uv/
+
+# Type checkers / tooling caches
+.mypy_cache/
+.pytype/
+.pytest_cache/
+.cache/
+
+# Coverage
+.coverage
+coverage.xml
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE/editor
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and runtime
+*.log
+server.log
+*.pid
+
+# Local env/config
+.env
+.env.*
+*.local
+
+# Build / dist
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Databases and indexes
+rag_docs.db
+*.sqlite
+*.db
+
+# Streamlit
+.streamlit/
+
+# Docker/backup
+*.bak
+
+# Internal tooling
+.qodo/
+
+# Project data (local)
+data/vector_db/
+data/conversations/
